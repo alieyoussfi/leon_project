@@ -196,7 +196,41 @@ body {
   padding-top: 60px;
   padding-bottom: 60px;
 }
+.services .services-content{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-gap: 30px;
+  margin-top: 100px;
+}
+.services .services-content .serv{
+  display: flex;
+  margin-bottom: 50px;
+}
+@media (max-width:767px) {
+  .services .services-content .serv{
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+  
+}
+.services .services-content .serv i{
+  color: var(--main-color);
+  flex-basis: 60px;
+}
+.services .services-content .serv .text{
+  flex: 1;  
+}
+.services .services-content .serv .text h3{
+  margin: -15px 0 20px;
+}
+.services .services-content .serv .text p{
+  color: #444;
+  font-weight: 300;
+  line-height: 1.6;
+}
 /* Services section end */
+
 
 
 
